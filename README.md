@@ -17,24 +17,14 @@ This project provisions a fully automated, tag-driven backup lifecycle on AWS us
 
 ## Deployment & Verification Screenshots
 
-### 1. Terraform Infrastructure Deployment
+### 1. EBS Volume & Tag-Based Targeting (`Backup = Daily`)
 
-![Terraform Deployment](image.png)
-![Terraform Apply](image-1.png)
-
-### 2. EBS Volume & Tag-Based Targeting (`Backup = Daily`)
-
-![EBS Volume](image-2.png)
 ![EBS Tags](image-3.png)
 
-### 3. Enabled AWS DLM Backup & Retention Policy
+### 2. Enabled AWS DLM Backup & Retention Policy
 
 ![DLM Policy](image-4.png)
 ![DLM Schedule](image-5.png)
-
-### 4. Least-Privilege IAM Service Role
-
-![IAM Role](image-6.png)
 
 ## How to Deploy
 
